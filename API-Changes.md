@@ -1,3 +1,7 @@
+## v1.2.0
+
+Maintenance release that marks non-CLS compliant members such ([see issue #106](https://github.com/morelinq/MoreLINQ/issues/106)) and adds missing null-argument checks.
+
 ## v1.1.1
 
 Bug fix release addressing [#102](https://github.com/morelinq/MoreLINQ/issues/102).
