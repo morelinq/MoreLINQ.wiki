@@ -1,3 +1,91 @@
+## v2.0.0
+
+### Added
+
+- `MoreLinq.OrderByDirection`
+- `MoreLinq.MoreEnumerable`
+  - `public static IEnumerable<TSource> Assert(IEnumerable<TSource> source,Func<TSource,bool> predicate)`
+  - `public static IEnumerable<TSource> Assert(IEnumerable<TSource> source,Func<TSource,bool> predicate,Func<TSource,Exception> errorSelector)`
+  - `public static bool AtLeast(IEnumerable<TSource> source,Int32 count)`
+  - `public static IEnumerable<TResult> Cartesian(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TSecond,TResult> resultSelector)`
+  - `public static IEnumerable<KeyValuePair<TKey,int>> CountBy(IEnumerable<TSource> source,Func<TSource,TKey> keySelector)`
+  - `public static IEnumerable<KeyValuePair<TKey,int>> CountBy(IEnumerable<TSource> source,Func<TSource,TKey> keySelector,IEqualityComparer<TKey> comparer)`
+  - `public static bool EndsWith(IEnumerable<T> first,IEnumerable<T> second)`
+  - `public static bool EndsWith(IEnumerable<T> first,IEnumerable<T> second,IEqualityComparer<T> comparer)`
+  - `public static IEnumerable<TResult> EquiZip(IEnumerable<T1> first,IEnumerable<T2> second,IEnumerable<T3> third,Func<T1,T2,T3,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> EquiZip(IEnumerable<T1> first,IEnumerable<T2> second,IEnumerable<T3> third,IEnumerable<T4> fourth,Func<T1,T2,T3,T4,TResult> resultSelector)`
+  - `public static IEnumerable<T> Exclude(IEnumerable<T> sequence,Int32 startIndex,Int32 count)`
+  - `public static IEnumerable<T> FallbackIfEmpty(IEnumerable<T> source,T fallback)`
+  - `public static IEnumerable<T> FallbackIfEmpty(IEnumerable<T> source,T fallback1,T fallback2)`
+  - `public static IEnumerable<T> FallbackIfEmpty(IEnumerable<T> source,T fallback1,T fallback2,T fallback3)`
+  - `public static IEnumerable<T> FallbackIfEmpty(IEnumerable<T> source,T fallback1,T fallback2,T fallback3,T fallback4)`
+  - `public static IEnumerable<T> FallbackIfEmpty(IEnumerable<T> source,T[] fallback)`
+  - `public static IEnumerable<T> FallbackIfEmpty(IEnumerable<T> source,IEnumerable<T> fallback)`
+  - `public static IEnumerable<TResult> FullGroupJoin(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TKey> firstKeySelector,Func<TSecond,TKey> secondKeySelector,Func<TKey,IEnumerable<TFirst>IEnumerable<TSecond>TResult> resultSelector)`
+  - `public static IEnumerable<TResult> FullGroupJoin(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TKey> firstKeySelector,Func<TSecond,TKey> secondKeySelector,Func<TKey,IEnumerable<TFirst>IEnumerable<TSecond>TResult> resultSelector,IEqualityComparer<TKey> comparer)`
+  - `public static IEnumerable<TResult> GroupAdjacent(IEnumerable<TSource> source,Func<TSource,TKey> keySelector,Func<TKey,IEnumerable<TSource>TResult> resultSelector)`
+  - `public static IEnumerable<TResult> GroupAdjacent(IEnumerable<TSource> source,Func<TSource,TKey> keySelector,Func<TKey,IEnumerable<TSource>TResult> resultSelector,IEqualityComparer<TKey> comparer)`
+  - `public static IEnumerable<TResult> Incremental(IEnumerable<TSource> sequence,Func<TSource,TSource,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> Incremental(IEnumerable<TSource> sequence,Func<TSource,TSource,int,TResult> resultSelector)`
+  - `public static IEnumerable<T> Interleave(IEnumerable<T> sequence,IEnumerable<T>[] otherSequences)`
+  - `public static IEnumerable<TResult> Lag(IEnumerable<TSource> source,Int32 offset,Func<TSource,TSource,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> Lag(IEnumerable<TSource> source,Int32 offset,TSource defaultLagValue,Func<TSource,TSource,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> Lead(IEnumerable<TSource> source,Int32 offset,Func<TSource,TSource,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> Lead(IEnumerable<TSource> source,Int32 offset,TSource defaultLeadValue,Func<TSource,TSource,TResult> resultSelector)`
+  - `public static IEnumerable<Action> NestedLoops(Action action,IEnumerable<int> loopCounts)`
+  - `public static IOrderedEnumerable<T> OrderBy(IEnumerable<T> source,Func<T,TKey> keySelector,OrderByDirection direction)`
+  - `public static IOrderedEnumerable<T> OrderBy(IEnumerable<T> source,Func<T,TKey> keySelector,IComparer<TKey> comparer,OrderByDirection direction)`
+  - `public static IOrderedEnumerable<T> ThenBy(IOrderedEnumerable<T> source,Func<T,TKey> keySelector,OrderByDirection direction)`
+  - `public static IOrderedEnumerable<T> ThenBy(IOrderedEnumerable<T> source,Func<T,TKey> keySelector,IComparer<TKey> comparer,OrderByDirection direction)`
+  - `public static IEnumerable<T> PartialSort(IEnumerable<T> source,Int32 count)`
+  - `public static IEnumerable<T> PartialSort(IEnumerable<T> source,Int32 count,OrderByDirection direction)`
+  - `public static IEnumerable<T> PartialSort(IEnumerable<T> source,Int32 count,IComparer<T> comparer)`
+  - `public static IEnumerable<T> PartialSort(IEnumerable<T> source,Int32 count,IComparer<T> comparer,OrderByDirection direction)`
+  - `public static IEnumerable<TSource> PartialSortBy(IEnumerable<TSource> source,Int32 count,Func<TSource,TKey> keySelector)`
+  - `public static IEnumerable<TSource> PartialSortBy(IEnumerable<TSource> source,Int32 count,Func<TSource,TKey> keySelector,OrderByDirection direction)`
+  - `public static IEnumerable<TSource> PartialSortBy(IEnumerable<TSource> source,Int32 count,Func<TSource,TKey> keySelector,IComparer<TKey> comparer)`
+  - `public static IEnumerable<TSource> PartialSortBy(IEnumerable<TSource> source,Int32 count,Func<TSource,TKey> keySelector,IComparer<TKey> comparer,OrderByDirection direction)`
+  - `public static IEnumerable<IList<T>> Permutations(IEnumerable<T> sequence)`
+  - `public static IEnumerable<int> Random()`
+  - `public static IEnumerable<int> Random(Random rand)`
+  - `public static IEnumerable<int> Random(Int32 maxValue)`
+  - `public static IEnumerable<int> Random(Random rand,Int32 maxValue)`
+  - `public static IEnumerable<int> Random(Int32 minValue,Int32 maxValue)`
+  - `public static IEnumerable<int> Random(Random rand,Int32 minValue,Int32 maxValue)`
+  - `public static IEnumerable<double> RandomDouble()`
+  - `public static IEnumerable<double> RandomDouble(Random rand)`
+  - `public static IEnumerable<T> RandomSubset(IEnumerable<T> sequence,Int32 subsetSize)`
+  - `public static IEnumerable<T> RandomSubset(IEnumerable<T> sequence,Int32 subsetSize,Random rand)`
+  - `public static IEnumerable<int> Rank(IEnumerable<TSource> source)`
+  - `public static IEnumerable<int> Rank(IEnumerable<TSource> source,IComparer<TSource> comparer)`
+  - `public static IEnumerable<int> RankBy(IEnumerable<TSource> source,Func<TSource,TKey> keySelector)`
+  - `public static IEnumerable<int> RankBy(IEnumerable<TSource> source,Func<TSource,TKey> keySelector,IComparer<TKey> comparer)`
+  - `public static IEnumerable<T> Repeat(IEnumerable<T> sequence,Int32 count)`
+  - `public static IEnumerable<KeyValuePair<T,int>> RunLengthEncode(IEnumerable<T> sequence)`
+  - `public static IEnumerable<KeyValuePair<T,int>> RunLengthEncode(IEnumerable<T> sequence,IEqualityComparer<T> comparer)`
+  - `public static IEnumerable<IEnumerable<T>> Segment(IEnumerable<T> source,Func<T,bool> newSegmentPredicate)`
+  - `public static IEnumerable<IEnumerable<T>> Segment(IEnumerable<T> source,Func<T,int,bool> newSegmentPredicate)`
+  - `public static IEnumerable<IEnumerable<T>> Segment(IEnumerable<T> source,Func<T,T,int,bool> newSegmentPredicate)`
+  - `public static IEnumerable<T> Slice(IEnumerable<T> sequence,Int32 startIndex,Int32 count)`
+  - `public static IEnumerable<TSource> SortedMerge(IEnumerable<TSource> source,OrderByDirection direction,IEnumerable<TSource>[] otherSequences)`
+  - `public static IEnumerable<TSource> SortedMerge(IEnumerable<TSource> source,OrderByDirection direction,IComparer<TSource> comparer,IEnumerable<TSource>[] otherSequences)`
+  - `public static bool StartsWith(IEnumerable<T> first,IEnumerable<T> second)`
+  - `public static bool StartsWith(IEnumerable<T> first,IEnumerable<T> second,IEqualityComparer<T> comparer)`
+  - `public static IEnumerable<IList<T>> Subsets(IEnumerable<T> sequence)`
+  - `public static IEnumerable<IList<T>> Subsets(IEnumerable<T> sequence,Int32 subsetSize)`
+  - `public static IEnumerable<TResult> TagFirstLast(IEnumerable<TSource> source,Func<TSource,bool,bool,TResult> resultSelector)`
+  - `public static IEnumerable<T> TraverseBreadthFirst(T root,Func<T,IEnumerable<T>> childrenSelector)`
+  - `public static IEnumerable<T> TraverseDepthFirst(T root,Func<T,IEnumerable<T>> childrenSelector)`
+  - `public static IEnumerable<IEnumerable<TSource>> Windowed(IEnumerable<TSource> source,Int32 size)`
+  - `public static IEnumerable<TResult> ZipShortest(IEnumerable<T1> first,IEnumerable<T2> second,IEnumerable<T3> third,Func<T1,T2,T3,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> ZipShortest(IEnumerable<T1> first,IEnumerable<T2> second,IEnumerable<T3> third,IEnumerable<T4> fourth,Func<T1,T2,T3,T4,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> ZipShortest(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TSecond,TResult> resultSelector)`
+
+### Removed
+
+- `MoreLinq.MoreEnumerable`
+    - `public static IEnumerable<TResult> Zip(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TSecond,TResult> resultSelector)`
+  
 ## v1.4.0
 
 - `MoreLinq.MoreEnumerable`
