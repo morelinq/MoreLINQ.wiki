@@ -1,3 +1,8 @@
+## v1.4.0
+
+- `MoreLinq.MoreEnumerable`
+  - `public static void ForEach(IEnumerable<T> source,Action<T,int> action)`
+
 ## v1.3.0
 
 `Scan` bug fix. See [issue #97](https://github.com/morelinq/MoreLINQ/issues/97) for details.
