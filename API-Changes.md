@@ -1,3 +1,15 @@
+## v1.1.0
+
+- `MoreLinq.MoreEnumerable`
+  - `public static IEnumerable<T> OrderedMerge(IEnumerable<T> first,IEnumerable<T> second)`
+  - `public static IEnumerable<T> OrderedMerge(IEnumerable<T> first,IEnumerable<T> second,IComparer<T> comparer)`
+  - `public static IEnumerable<T> OrderedMerge(IEnumerable<T> first,IEnumerable<T> second,Func<T,TKey> keySelector)`
+  - `public static IEnumerable<TResult> OrderedMerge(IEnumerable<T> first,IEnumerable<T> second,Func<T,TKey> keySelector,Func<T,TResult> firstSelector,Func<T,TResult> secondSelector,Func<T,T,TResult> bothSelector)`
+  - `public static IEnumerable<TResult> OrderedMerge(IEnumerable<T> first,IEnumerable<T> second,Func<T,TKey> keySelector,Func<T,TResult> firstSelector,Func<T,TResult> secondSelector,Func<T,T,TResult> bothSelector,IComparer<TKey> comparer)`
+  - `public static IEnumerable<TResult> OrderedMerge(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TKey> firstKeySelector,Func<TSecond,TKey> secondKeySelector,Func<TFirst,TResult> firstSelector,Func<TSecond,TResult> secondSelector,Func<TFirst,TSecond,TResult> bothSelector)`
+  - `public static IEnumerable<TResult> OrderedMerge(IEnumerable<TFirst> first,IEnumerable<TSecond> second,Func<TFirst,TKey> firstKeySelector,Func<TSecond,TKey> secondKeySelector,Func<TFirst,TResult> firstSelector,Func<TSecond,TResult> secondSelector,Func<TFirst,TSecond,TResult> bothSelector,IComparer<TKey> comparer)`
+  - `public static IEnumerable<TState> Scan(IEnumerable<TSource> source,TState seed,Func<TState,TSource,TState> transformation)`
+
 ## v1.0.16006
 
 This release contains minor internal implementation changes. There were no
