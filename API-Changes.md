@@ -1,3 +1,7 @@
+## v1.1.1
+
+Bug fix release addressing [#102](https://github.com/morelinq/MoreLINQ/issues/102).
+
 ## v1.1.0
 
 - `MoreLinq.MoreEnumerable`
