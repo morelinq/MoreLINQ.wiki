@@ -1,3 +1,7 @@
+## v1.3.0
+
+`Scan` bug fix. See [issue #97](https://github.com/morelinq/MoreLINQ/issues/97) for details.
+
 ## v1.2.0
 
 Maintenance release that marks non-CLS compliant members such ([see issue #106](https://github.com/morelinq/MoreLINQ/issues/106)) and adds missing null-argument checks.
