@@ -1,3 +1,39 @@
+## v2.4.0
+
+### Added
+
+- `MoreLinq.MoreEnumerable`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static TResult Fold(IEnumerable<T> source,Func<T,T,T,T,T,T,T,T,T,T,T,T,T,T,T,T,TResult> folder)`
+  - `public static ValueTuple<IEnumerable<T>IEnumerable<T>> Partition(IEnumerable<T> source,Func<T,bool> predicate)`
+  - `public static TResult Partition(IEnumerable<T> source,Func<T,bool> predicate,Func<IEnumerable<T>IEnumerable<T>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<bool,T>> source,Func<IEnumerable<T>IEnumerable<T>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<Nullable<bool>T>> source,Func<IEnumerable<T>IEnumerable<T>IEnumerable<T>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<TKey,TElement>> source,TKey key,Func<IEnumerable<TElement>IEnumerable<IGrouping<TKey,TElement>>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<TKey,TElement>> source,TKey key,IEqualityComparer<TKey> comparer,Func<IEnumerable<TElement>IEnumerable<IGrouping<TKey,TElement>>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<TKey,TElement>> source,TKey key1,TKey key2,Func<IEnumerable<TElement>IEnumerable<TElement>IEnumerable<IGrouping<TKey,TElement>>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<TKey,TElement>> source,TKey key1,TKey key2,IEqualityComparer<TKey> comparer,Func<IEnumerable<TElement>IEnumerable<TElement>IEnumerable<IGrouping<TKey,TElement>>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<TKey,TElement>> source,TKey key1,TKey key2,TKey key3,Func<IEnumerable<TElement>IEnumerable<TElement>IEnumerable<TElement>IEnumerable<IGrouping<TKey,TElement>>TResult> resultSelector)`
+  - `public static TResult Partition(IEnumerable<IGrouping<TKey,TElement>> source,TKey key1,TKey key2,TKey key3,IEqualityComparer<TKey> comparer,Func<IEnumerable<TElement>IEnumerable<TElement>IEnumerable<TElement>IEnumerable<IGrouping<TKey,TElement>>TResult> resultSelector)`
+  - `public static Dictionary<TKey,TValue> ToDictionary(IEnumerable<KeyValuePair<TKey,TValue>> source)`
+  - `public static Dictionary<TKey,TValue> ToDictionary(IEnumerable<KeyValuePair<TKey,TValue>> source,IEqualityComparer<TKey> comparer)`
+  - `public static Dictionary<TKey,TValue> ToDictionary(IEnumerable<ValueTuple<TKey,TValue>> source)`
+  - `public static Dictionary<TKey,TValue> ToDictionary(IEnumerable<ValueTuple<TKey,TValue>> source,IEqualityComparer<TKey> comparer)`
+  - `public static ILookup<TKey,TValue> ToLookup(IEnumerable<KeyValuePair<TKey,TValue>> source)`
+  - `public static ILookup<TKey,TValue> ToLookup(IEnumerable<KeyValuePair<TKey,TValue>> source,IEqualityComparer<TKey> comparer)`
+  - `public static ILookup<TKey,TValue> ToLookup(IEnumerable<ValueTuple<TKey,TValue>> source)`
+  - `public static ILookup<TKey,TValue> ToLookup(IEnumerable<ValueTuple<TKey,TValue>> source,IEqualityComparer<TKey> comparer)`
+
 ## v2.3.0
 
 ### Added
