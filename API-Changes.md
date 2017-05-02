@@ -1,3 +1,13 @@
+## v2.2.0
+
+### Added
+
+- `MoreLinq.MoreEnumerable`
+  - `public static IEnumerable<T> Repeat(IEnumerable<T> sequence)`
+  - `public static IEnumerable<int> Sequence(Int32 start,Int32 stop)`
+  - `public static IEnumerable<int> Sequence(Int32 start,Int32 stop,Int32 step)`
+  - `public static IEnumerable<T> SkipLast(IEnumerable<T> source,Int32 count)`
+
 ## v2.1.0
 
 ### Added
