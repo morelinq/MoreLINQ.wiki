@@ -1,3 +1,13 @@
+## v2.3.0
+
+### Added
+
+- `MoreLinq.MoreEnumerable`
+  - `public static TSource AggregateRight(IEnumerable<TSource> source,Func<TSource,TSource,TSource> func)`
+  - `public static TAccumulate AggregateRight(IEnumerable<TSource> source,TAccumulate seed,Func<TSource,TAccumulate,TAccumulate> func)`
+  - `public static TResult AggregateRight(IEnumerable<TSource> source,TAccumulate seed,Func<TSource,TAccumulate,TAccumulate> func,Func<TAccumulate,TResult> resultSelector)`
+  - `public static IEnumerable<TResult> Unfold(TState state,Func<TState,T> generator,Func<T,bool> predicate,Func<T,TState> stateSelector,Func<T,TResult> resultSelector)`
+
 ## v2.2.0
 
 ### Added
