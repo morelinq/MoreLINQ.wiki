@@ -1,3 +1,19 @@
+## v2.1.0
+
+### Added
+
+- `MoreLinq.MoreEnumerable`
+  - `public static bool AtLeast(IEnumerable<T> source,Int32 count)`
+  - `public static bool AtMost(IEnumerable<T> source,Int32 count)`
+  - `public static bool CountBetween(IEnumerable<T> source,Int32 min,Int32 max)`
+  - `public static bool Exactly(IEnumerable<T> source,Int32 count)`
+  - `public static IEnumerable<T> FillBackward(IEnumerable<T> source)`
+  - `public static IEnumerable<T> FillBackward(IEnumerable<T> source,Func<T,bool> predicate)`
+  - `public static IEnumerable<T> FillBackward(IEnumerable<T> source,Func<T,bool> predicate,Func<T,T,T> fillSelector)`
+  - `public static IEnumerable<T> FillForward(IEnumerable<T> source)`
+  - `public static IEnumerable<T> FillForward(IEnumerable<T> source,Func<T,bool> predicate)`
+  - `public static IEnumerable<T> FillForward(IEnumerable<T> source,Func<T,bool> predicate,Func<T,T,T> fillSelector)`
+
 ## v2.0.0
 
 ### Added
